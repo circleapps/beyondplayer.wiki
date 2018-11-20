@@ -8,4 +8,4 @@
 
 ## FAQ
 
-* [[常见问题|FAQ Chinese]]
+* [[常见问题|FAQs Chinese]]
