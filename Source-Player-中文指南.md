@@ -1,5 +1,6 @@
 Source Player是一款专门为英语学习者定制的视频播放工具。目前，它暂时只支持MacOS平台。
-这篇文章介绍了如何通过这个软件在观看视频的过程中高效学习英语的方法。
+
+这篇文章介绍了如何通过Source Player在观看视频的过程中高效学习英语的方法。
 
 
 View definitions easily as you watch videos.
