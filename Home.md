@@ -1,6 +1,6 @@
 ## Guide
 
-* [[Source Player 中文指南 |Source Player Guide Zh-cn]] 
+* [[Source Player 中文指南]] 
 
 ## Manual
 
