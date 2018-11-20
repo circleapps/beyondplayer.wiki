@@ -12,5 +12,5 @@
 
 ## Links
 
-* [Product Home|https://circleapps.co]
-* [Product Page on Mac App Store|https://itunes.apple.com/cn/app/source-player/id1441871343?l=en&mt=12] 
+* [Product Home](https://circleapps.co)
+* [Product Page on Mac App Store](https://itunes.apple.com/cn/app/source-player/id1441871343?l=en&mt=12)
