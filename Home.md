@@ -1,6 +1,6 @@
 ## Guide
 
-* [[Source Player 中文指南]](https://circleapps.co/Source%20Player%20Guide%20Chinese/Source%20Player%20Guide%20Chinese.html)
+* [Source Player 中文指南](https://circleapps.co/Source%20Player%20Guide%20Chinese/Source%20Player%20Guide%20Chinese.html)
 
 ## Manual
 
