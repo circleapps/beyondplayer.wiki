@@ -1,6 +1,8 @@
 ## Guide
 
 * [Source Player 中文指南](https://circleapps.co/Source%20Player%20Guide%20Chinese/Source%20Player%20Guide%20Chinese.html)
+* [Source Player User Guide (TODO)]()
+
 
 ## Manual
 
@@ -9,7 +11,7 @@
 ## FAQs
 
 * [[常见问题|FAQs Chinese]]
-* [[FAQs|FAQs English]]
+* [[FAQs TODO|FAQs English]]
 
 ## Links
 
