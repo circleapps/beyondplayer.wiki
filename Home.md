@@ -9,6 +9,7 @@
 ## FAQs
 
 * [[常见问题|FAQs Chinese]]
+* [[FAQs|FAQs English]]
 
 ## Links
 
