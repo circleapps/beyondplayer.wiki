@@ -11,7 +11,7 @@
 ## FAQs
 
 * [[常见问题|FAQs Chinese]]
-* [[FAQs TODO|FAQs English]]
+* [[FAQs (TODO)|FAQs English]]
 
 ## Links
 
