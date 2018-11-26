@@ -13,4 +13,5 @@
 ## Links
 
 * [Product Home](https://circleapps.co)
-* [Product Page on Mac App Store](https://itunes.apple.com/cn/app/source-player/id1441871343?l=en&mt=12)
+* [Source Player on Mac App Store](https://itunes.apple.com/cn/app/source-player/id1441871343?l=en&mt=12)
+* [Source Player Lite (free) on Mac App Store](https://itunes.apple.com/cn/app/source-player-lite/id1444389594?l=en&mt=12)
