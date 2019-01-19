@@ -15,4 +15,4 @@
 
 ## Others
 
-[[Open Source Software Attribution|Open Source Software Attribution]]
+* [[Open Source Software Attribution|Open Source Software Attribution]]
