@@ -1,0 +1,15 @@
+## 1.2.2
+
+### Improvements
+1. Redesign player UI
+2. Support displaying second subtitle
+3. Allow downloading subtitle other than English language
+4. YouTube: support maximized view for YouTube browser, you can browse YouTube videos in the same way as you browse YouTube in a web browser
+5. YouTube: add another playback method for YouTube player 
+6. Block screensaver while playing 
+7. Lots of bugfixes and small improvements
+
+### Changes
+1. Add back "recently files" in application menu
+2. Drop support for macOS 10.10 due to the limitation of third-party component
+3. Drop support for macOS 10.11 due to the limitation of third-party component, may add it back once we find a solution
