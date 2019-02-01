@@ -1,7 +1,7 @@
 ## 1.2.4
 
-Fixed crash when subtitle contains a special word.
-Avoid scrolling when user hits spacebar in subtitle panel.
+1. Fixed crash when subtitle contains a special word.
+2. Avoid scrolling when user hits spacebar in subtitle panel.
 
 ## 1.2.2
 
