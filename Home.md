@@ -1,5 +1,5 @@
 
-[[中文版 | Source Player 中文百科]]
+[[中文百科 | Source Player 中文百科]]
 
 ## Documentations
 
