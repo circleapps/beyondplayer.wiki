@@ -4,10 +4,10 @@
 * [用户手册](https://circleapps.co/Source%20Player%20Documentation/Source%20Player%20Documentation.html)
 * [[常见问题|FAQs Chinese]]
 
-## 媒体评测
+## 评测
 
-* [少数派| 为学习英语而打造的 Mac 视频播放器：Source Player](https://sspai.com/post/51988)
-* [Source Player：专为英语学习者设计的视频播放器](https://www.waerfa.com/source-player-review)
+* [少数派 | 为学习英语而打造的 Mac 视频播放器：Source Player](https://sspai.com/post/51988)
+* [Mac玩儿法 | Source Player：专为英语学习者设计的视频播放器](https://www.waerfa.com/source-player-review)
 
 ## 链接
 
