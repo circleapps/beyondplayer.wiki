@@ -1,4 +1,4 @@
-## 1.2.9 and 1.2.8
+## 1.2.9 - 1.2.8
 
 1. Fixed an issue where subtitle does not get updated when application window is not focused.
 2. Fixed a subtitle display issue for YouTube player when network is slow.
