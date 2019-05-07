@@ -7,7 +7,7 @@
 5. Minor UI changes and improvements.
 6. Bugfix
 
-(**7 May 2019**)
+(2019/5/7)
 
 ## 1.2.9 - 1.2.8
 
