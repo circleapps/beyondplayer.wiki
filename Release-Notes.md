@@ -1,4 +1,4 @@
-## 1.3.0
+## 1.3.0 (2019-5-8)
 
 1. Automatic word notification by annotating word with the definition from local or web dictionary.
 2. More convenient way to select text in the subtitle at the bottom of video player.
