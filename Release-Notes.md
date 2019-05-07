@@ -1,4 +1,4 @@
-## 1.3.0 (2019-5-8)
+## 1.3.0
 
 1. Automatic word notification by annotating word with the definition from local or web dictionary.
 2. More convenient way to select text in the subtitle at the bottom of video player.
@@ -6,6 +6,8 @@
 4. Add keyboard shortcuts to change loop range.
 5. Minor UI changes and improvements.
 6. Bugfix
+
+(**7 May 2019**)
 
 ## 1.2.9 - 1.2.8
 
