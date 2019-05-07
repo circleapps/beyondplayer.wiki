@@ -1,3 +1,5 @@
+* [[更新日志]]
+
 ## 文档
 
 * [使用指南](https://circleapps.co/Source%20Player%20Guide%20Chinese/Source%20Player%20Guide%20Chinese.html)
