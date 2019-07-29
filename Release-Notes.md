@@ -1,3 +1,12 @@
+## 2.0.0
+
+Changed app name from “Source Player” to BeyondPlayer Pro, changed app icon.
+Added Chinese localizations.
+Added clip library. You can extract video clip with lines from movie to clip library.
+Small user interface refinements.
+Bugfix.
+Added video tutorial in help menu.
+
 ## 1.3.0
 
 1. Automatic word notification by annotating word with the definition from local or web dictionary.
