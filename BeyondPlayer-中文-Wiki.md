@@ -2,7 +2,6 @@
 
 ## 文档
 
-* [使用指南](https://circleapps.co/Source%20Player%20Guide%20Chinese/Source%20Player%20Guide%20Chinese.html)
 * [[常见问题|FAQs Chinese]]
 
 ## 评测
@@ -13,8 +12,8 @@
 ## 链接
 
 * [产品主页](https://circleapps.co)
-* [下载 Source Player Pro](https://itunes.apple.com/cn/app/source-player/id1441871343?l=en&mt=12)
-* [下载 Source Player Lite (free)](https://itunes.apple.com/cn/app/source-player-lite/id1444389594?l=en&mt=12)
+* [下载 BeyondPlayer Pro](https://itunes.apple.com/cn/app/source-player/id1441871343?l=en&mt=12)
+* [下载 BeyondPlayer Lite (free)](https://itunes.apple.com/cn/app/source-player-lite/id1444389594?l=en&mt=12)
 
 ## 其他
 
