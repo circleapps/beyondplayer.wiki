@@ -1,11 +1,11 @@
 ## 2.0.0
 
-Changed app name from “Source Player” to BeyondPlayer Pro, changed app icon.
-Added Chinese localizations.
-Added clip library. You can extract video clip with lines from movie to clip library.
-Small user interface refinements.
-Bugfix.
-Added video tutorial in help menu.
+1. Changed app name from “Source Player” to BeyondPlayer Pro, changed app icon.
+2. Added Chinese localizations.
+3. Added clip library. You can extract video clip with lines from movie to clip library.
+4. Small user interface refinements.
+5. Bugfix.
+6. Added video tutorial in help menu.
 
 ## 1.3.0
 
