@@ -6,6 +6,7 @@
 * [BeyondPlayer - 英语学习者的视频播放器](https://zhuanlan.zhihu.com/p/76022520)
 * [BeyondPlayer 2.0 的两个新特性](https://zhuanlan.zhihu.com/p/76252233)
 * [你适合用 BeyondPlayer 学英语吗?](https://zhuanlan.zhihu.com/p/77852768)
+* [怎样用好 BeyondPlayer 内置的在线词典](https://zhuanlan.zhihu.com/p/78219932)
 
 ## 评测
 
