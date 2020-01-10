@@ -18,6 +18,7 @@
 * [产品主页](https://circleapps.co)
 * [下载 BeyondPlayer Pro](https://itunes.apple.com/cn/app/source-player/id1441871343?l=en&mt=12)
 * [下载 BeyondPlayer Lite (free)](https://itunes.apple.com/cn/app/source-player-lite/id1444389594?l=en&mt=12)
+* [Chrome 插件](https://chrome.google.com/webstore/detail/open-in-beyondplayer-pro/cbcaadcmbfdbanoggkblcjjcfkgmigkh)
 
 ## 其他
 
